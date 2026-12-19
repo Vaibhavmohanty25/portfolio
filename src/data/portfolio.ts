@@ -1,7 +1,7 @@
 // This is the single place to update profile links and project details.
 export const profile = {
   name: "VAIBHAV MOHANTY",
-  role: "AI/ML ENGINEER",
+  role: "AI/ML Engineer & Full-Stack Developer",
   intro: "I build AI systems that turn complex information into clear, useful decisions.",
   email: "mohanty.vaibhav2005@gmail.com",
   github: "https://github.com/Vaibhavmohanty25",

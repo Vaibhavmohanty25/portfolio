@@ -206,3 +206,26 @@ body { background: #000; font-family: 'Space Grotesk Variable', sans-serif; }
   *,*::before,*::after { animation: none !important; transition: none !important; }
   .project-cover:hover,.solid-button:hover { transform: none; }
 }
+
+.oss { background: var(--panel); border-block: 1px solid var(--line); }
+.oss-row { display:grid; grid-template-columns: 29% 1fr auto; align-items:center; gap:1.4rem; padding:1.55rem 0; border-bottom:1px solid var(--line); }
+.oss-row .mono, .oss-labels, .oss-row small { font: .82rem var(--font-mono); color:var(--muted); overflow-wrap:anywhere; }
+.oss-labels { padding:.8rem 0; letter-spacing:.12em; }
+.oss-row strong { font-size:clamp(1.05rem,1.6vw,1.55rem); line-height:1.25; }
+.oss-row .oss-status { display:flex; gap:.75rem; align-items:center; color:var(--cyan); }
+.oss-status svg { width:1rem; }
+.oss-row [data-status="Merged"], a.oss-row:hover strong, .oss aside a { color:var(--accent); }
+.oss-row [data-status^="Closed"] { color:var(--muted); }
+.oss aside { margin-top:3rem; max-width:78ch; }
+.oss aside h3 { font-size:1.6rem; }
+.oss aside p { margin-top:1rem; color:var(--muted); line-height:1.6; }
+.oss aside a { font-weight:700; margin-right:.6rem; }
+.oss aside a:hover { text-decoration:underline; }
+@media (max-width: 850px) {
+  .oss .section-heading { display:block; }
+  .oss .text-link { margin-top:1.5rem; }
+  .oss-row { grid-template-columns:1fr auto; gap:.65rem; }
+  .oss-row strong { grid-column:1/-1; grid-row:2; }
+  .oss-labels { display:none; }
+  .oss-row .mono { font-size:.72rem; }
+}
